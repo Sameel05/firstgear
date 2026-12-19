@@ -1,0 +1,541 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #faf4e7;
+  color: #241f19;
+  font:
+    16px/1.5 Arial,
+    sans-serif;
+}
+header,
+footer,
+.actions,
+.line,
+nav,
+.logo,
+button,
+.btn,
+small,
+.check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+header,
+footer {
+  justify-content: space-between;
+  padding: 0 4.2%;
+  height: 88px;
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+button,
+.btn,
+nav a,
+small {
+  font:
+    500 13px/1.2 "Courier New",
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+}
+button,
+.btn {
+  justify-content: center;
+  background: #201c17;
+  color: #fff6e1;
+  padding: 15px 21px;
+  border: none;
+  border-radius: 5px;
+}
+button:hover,
+.btn:hover {
+  background: #70321e;
+  color: white;
+}
+nav {
+  gap: 1.1vw;
+}
+nav a,
+.link {
+  background: none;
+  color: inherit;
+  padding: 10px 13px;
+  border-radius: 4px;
+}
+.active,
+nav a:hover,
+.light {
+  background: #efdfc9;
+  color: #873619;
+}
+.logo {
+  font: bold 34px Georgia;
+  letter-spacing: -2px;
+  gap: 8px;
+}
+.logo svg,
+article > svg,
+section > small {
+  color: #a83e1b;
+}
+.hamb {
+  display: none;
+}
+.hero {
+  margin: 0 2.3%;
+  height: clamp(620px, 51vw, 960px);
+  border-radius: 20px;
+  background:
+    linear-gradient(#41180c30, transparent 68%),
+    url(/road.png) center bottom/100% 100%;
+  color: #fff2d9;
+  text-align: center;
+  padding-top: 4vw;
+}
+.hero small,
+.hero .actions {
+  color: inherit;
+  justify-content: center;
+}
+.hero small {
+  letter-spacing: 0.15em;
+  font-size: 14px;
+  gap: 6px;
+}
+h1,
+h2,
+h3 {
+  font:
+    normal 6.25vw/0.95 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 1.3vw 0;
+}
+h1 em {
+  font-weight: 400;
+}
+.hero p {
+  font-size: clamp(16px, 1.25vw, 24px);
+  margin: 1.4vw auto 1.8vw;
+}
+.hero .btn {
+  border: 1px solid #ffedd6ad;
+  background: #712a1826;
+}
+.hero .btn:hover {
+  background: #702713;
+}
+.hero button,
+.hero .btn {
+  height: 50px;
+  padding: 0 24px;
+}
+.actions {
+  flex-wrap: wrap;
+}
+section:not(.hero) {
+  padding: 5vw 6%;
+  border-bottom: 1px solid #dfd5c3;
+}
+h2 {
+  font-size: clamp(40px, 4.4vw, 80px);
+  margin: 18px 0 34px;
+}
+h3 {
+  font-size: 32px;
+  margin: 15px 0;
+}
+p {
+  max-width: 670px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 15px;
+}
+article {
+  border: 1px solid #dbcbb3;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 12px 0;
+  background: #fffaf0;
+}
+article p {
+  color: #675b4d;
+}
+.grid article {
+  display: flex;
+  flex-direction: column;
+}
+.grid button {
+  margin-top: auto;
+}
+details,
+.line {
+  padding: 20px 0;
+  border-bottom: 1px solid #dfd5c3;
+}
+summary {
+  cursor: pointer;
+  font: 24px Georgia;
+}
+.line {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+#about {
+  background: #eedfc9;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #20140ea8;
+  padding: 16px;
+  z-index: 4;
+}
+form {
+  position: relative;
+  width: min(100%, 485px);
+  padding: 32px;
+  background: #faf4e7;
+  max-height: 90dvh;
+  overflow: auto;
+  border-radius: 16px;
+}
+form button,
+form h3 {
+  margin: 16px 0;
+}
+form button:not(.close) {
+  width: 100%;
+}
+.close,
+.hamb {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  color: #241f19;
+  background: none;
+  padding: 8px;
+}
+label {
+  display: block;
+  margin: 12px 0;
+  font-size: 15px;
+}
+input,
+select {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  border: 1px solid #cdbcaa;
+  background: #fffdf6;
+  font: 16px Arial;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 6px;
+  color: inherit;
+}
+.check input {
+  width: auto;
+}
+.portal .actions {
+  margin: 22px 0;
+}
+.portal button {
+  padding: 12px;
+}
+.portal small,
+form small,
+[role="alert"] {
+  color: #913617;
+}
+progress {
+  display: block;
+  width: 100%;
+  accent-color: #aa481f;
+  margin: 8px 0 15px;
+}
+.toast {
+  position: fixed;
+  bottom: 18px;
+  background: #241f19;
+  color: white;
+  padding: 15px;
+  left: 5%;
+  z-index: 6;
+}
+@media (max-width: 970px) {
+  nav {
+    display: none;
+  }
+  nav.show {
+    display: grid;
+    position: absolute;
+    top: 74px;
+    left: 0;
+    width: 100%;
+    background: #faf4e7;
+    z-index: 3;
+    padding: 15px;
+  }
+  .hamb {
+    display: flex;
+    position: static;
+  }
+  header {
+    height: 74px;
+    gap: 6px;
+    padding: 0 3%;
+  }
+  header span {
+    margin-right: auto;
+  }
+  .logo {
+    font-size: 26px;
+  }
+  .logo svg {
+    width: 28px;
+  }
+  header button {
+    font-size: 12px;
+    padding: 12px;
+  }
+  .hero {
+    padding-top: 55px;
+    background-size: auto 100%;
+    height: 630px;
+  }
+  h1 {
+    font-size: clamp(44px, 9vw, 72px);
+    margin: 22px 0;
+  }
+  .hero p {
+    margin: 16px auto 24px;
+    max-width: 85%;
+  }
+  section:not(.hero) {
+    padding: 45px 5%;
+  }
+}
+@media (max-width: 600px) {
+  .hero {
+    margin: 0 12px;
+    height: 610px;
+    background-position: 48% bottom;
+    border-radius: 14px;
+    padding-top: 56px;
+  }
+  .hero p {
+    max-width: 290px;
+  }
+  .hero button,
+  .hero .btn {
+    padding: 0 11px;
+    font-size: 12px;
+    letter-spacing: 0;
+    height: 46px;
+    gap: 6px;
+  }
+  .hero .actions {
+    gap: 8px;
+  }
+  .hero button svg {
+    display: none;
+  }
+  header button {
+    padding: 10px 8px;
+    letter-spacing: 0;
+  }
+  .portal button {
+    font-size: 12px;
+  }
+  form {
+    padding: 22px;
+  }
+  .logo {
+    gap: 4px;
+  }
+  .hero small {
+    font-size: 12px;
+  }
+  h1 {
+    font-size: 10.9vw;
+  }
+}
+@media print {
+  header,
+  button,
+  .actions {
+    display: none;
+  }
+}
+.auth {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+  min-height: 100dvh;
+}
+.auth aside {
+  background: #9d431f url(/road.png) center bottom/cover;
+  color: #fff4df;
+  text-align: center;
+  border-radius: 20px;
+  padding: 6vh 0;
+}
+.auth aside a {
+  justify-content: center;
+}
+.auth h1 {
+  font-size: clamp(55px, 5.3vw, 105px);
+  margin: 9vh 0;
+}
+.auth section:not(.hero) {
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  border: 0;
+}
+.auth form {
+  max-height: none;
+  background: transparent;
+}
+.auth form a,
+.back {
+  color: #973819;
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+.auth h2 {
+  font-size: clamp(42px, 4vw, 60px);
+  margin-bottom: 20px;
+}
+.otp {
+  padding: 18px;
+  background: #f0dfc7;
+  border-radius: 9px;
+}
+.otp strong,
+input[name="code"] {
+  letter-spacing: 0.25em;
+  font-size: 23px;
+}
+.auth button {
+  padding: 18px;
+}
+.login {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.login a {
+  font: 14px monospace;
+  text-transform: uppercase;
+  padding: 12px;
+}
+.login .btn {
+  color: #fff4df;
+}
+.portal h2 {
+  margin-top: 36px;
+}
+.portal .grid article {
+  min-width: 0;
+}
+.portal .grid article b {
+  font: normal 30px Georgia;
+}
+.portal article {
+  overflow-wrap: anywhere;
+}
+.portal .line button {
+  margin-left: auto;
+}
+.portal .actions {
+  gap: 7px;
+}
+.portal article small {
+  white-space: normal;
+}
+.sub {
+  color: #71482f;
+}
+.stat {
+  font-size: 42px;
+  letter-spacing: -0.04em;
+  font-family: Georgia;
+}
+.portal input[type="checkbox"] {
+  width: auto;
+  display: inline;
+}
+.portal article h3 {
+  margin-top: 4px;
+}
+.portal details {
+  padding: 14px;
+}
+.portal .actions button {
+  font-size: 13px;
+}
+.portal .actions button:hover {
+  background: #753822;
+  color: white;
+}
+@media (max-width: 850px) {
+  .auth {
+    display: block;
+    padding: 10px;
+  }
+  .auth aside {
+    padding: 18px;
+    background-position: center 35%;
+  }
+  .auth h1 {
+    display: none;
+  }
+  .auth form {
+    padding: 10px;
+  }
+  .login a {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .login {
+    gap: 2px;
+  }
+  .login button {
+    display: none;
+  }
+  header .logo {
+    font-size: 23px;
+  }
+}
+.portal form {
+  padding: 14px 0;
+  max-height: none;
+  background: transparent;
+}
+.portal .grid {
+  margin-bottom: 18px;
+}
+.portal form input {
+  max-width: 100%;
+}
+.portal .line {
+  gap: 10px;
+}
+footer {
+  flex-wrap: wrap;
+}
+@media(max-width:1120px) and (min-width:971px){nav{gap:0}nav a,nav .link{padding:9px}.login a{padding:10px}}
+@media(max-width:420px){header .logo{font-size:22px}header .logo svg{width:22px}.login a{font-size:12px;padding:6px}header{padding:0 2%}.portal .grid{grid-template-columns:1fr}header .link{font-size:11px;padding:5px}footer{padding:14px 4%}}
